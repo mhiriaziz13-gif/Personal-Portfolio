@@ -92,7 +92,7 @@
     "eslint-config-next": "16.4.5",
     "firebase-tools": "15.34.2",
     "lighthouse": "^13.4.1",
-    "postcss": "8.5.23",
+    "postcss": "8.5.25",
     "tailwindcss": "^3.4.19",
     "typescript": "^5.9.3",
     "vitest": "^4.1.10"
